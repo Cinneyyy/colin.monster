@@ -1,0 +1,16 @@
+:root {
+    --scheme-border-color: white;
+    --scheme-text-color: white;
+}
+
+img {
+    width: 80px;
+    margin-bottom: -5px;
+}
+
+#button-88x31 {
+    --scale: 2;
+    width: calc(var(--scale) * 88px);
+    height: calc(var(--scale) * 31px);
+    image-rendering: crisp-edges;
+}
