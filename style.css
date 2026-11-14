@@ -67,6 +67,12 @@ html {
     background-image: var(--scheme-bg-image);
     background-size: cover;
     background-repeat: repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
 }
 
 body {
@@ -75,13 +81,11 @@ body {
 
     background: radial-gradient(circle at 50% 50%, var(--scheme-bg-light-color), var(--scheme-bg-dark-color) 90%);
 
-    width: 92%;
+    width: calc(100vw - 10vh);
+    padding: 0.5vh;
 
-    padding: 7px;
-    padding-top: 9px;
-
-    margin-top: 50px;
-    margin-bottom: 50px;
+    margin-top: 5vh;
+    margin-bottom: 5vh;
 }
 
 .widget {
