@@ -91,7 +91,7 @@ function parseEvent(summary, location, dateTime, repeat, exemptions, events) {
 }
 
 async function loadWebCal(id, events) {
-    const response = await fetch(`https://cal.colin.monster/${id}`);
+    const response = await fetch(`https://api.colin.monster/${id}`);
     if(!response.ok) {
         return false;
     }
